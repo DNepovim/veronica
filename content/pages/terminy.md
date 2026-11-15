@@ -1,5 +1,5 @@
 ---
-title: Termíny
+title: Kdy a kde?
 text: |
   ## 1. víkendovka:
 
@@ -9,7 +9,8 @@ text: |
   ## Letní část:
 
   14.–23. srpna 2027\
-  (základnu včas zveřejníme)
+  Skautská základna Zikmundov, obec Lukov u Zlína\
+  49.2937494n, 17.7537292e
 
   ## 2. víkendovka:
 
