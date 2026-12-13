@@ -25,8 +25,8 @@ export async function generateStaticParams() {
   return pages;
 }
 
-export async function generateMetadata({ params }: { params: { slug: string[] } }): Promise<Metadata> {
-  const [currentUrl, activeItem] = params.slug;
+export async function generateMetadata({ params }: { params: Promise<{ slug: string[] }> }): Promise<Metadata> {
+  const [currentUrl, activeItem] = (await params).slug;
 
   const { data: siteConfig } = await client.queries.configuration({ relativePath: "siteConfig.json" });
 
@@ -56,8 +56,8 @@ export async function generateMetadata({ params }: { params: { slug: string[] } 
   };
 }
 
-export default async function Page({ params }: { params: { slug: string } }) {
-  const [currentUrl, activeItem] = params.slug;
+export default async function Page({ params }: { params: Promise<{ slug: string[] }> }) {
+  const [currentUrl, activeItem] = (await params).slug;
   const {
     data: { pages },
   } = await client.queries.pages({
