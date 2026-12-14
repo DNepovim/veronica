@@ -3,7 +3,7 @@ title: Přihlašování
 text: |
   # Přihlašování pro ročník 2027:
 
-  spustíme 12. prosince 2026!
+  spuštěno!
 
   # Pro koho je kurz určen:
 
