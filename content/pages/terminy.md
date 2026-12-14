@@ -9,8 +9,7 @@ text: |
   ## Letní část:
 
   13.–22. srpna 2027\
-  Skautská základna Zikmundov, obec Lukov u Zlína\
-  49.2937494n, 17.7537292e
+  [Skautská základna Zikmundov](https://orjzlin.skauting.cz/zikmundov/), obec Lukov u Zlína
 
   ## 2. víkendovka:
 
