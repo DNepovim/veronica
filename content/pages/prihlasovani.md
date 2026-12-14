@@ -3,7 +3,7 @@ title: Přihlašování
 text: |
   # Přihlašování pro ročník 2027:
 
-  spuštěno!
+  spuštěno! [klikni tu](https://kurzy.skaut.cz/event-educations/3641?ID_EventEducationGroup=lesniKurz\&SortBy=PRIHLASOVANI\&ExpandedEventEducationType=true)
 
   # Pro koho je kurz určen:
 
