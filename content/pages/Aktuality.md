@@ -38,11 +38,12 @@ teams:
 
           A co pro mě a mé okolí znamená aktivní občanství? Nad konkrétními příklady z praxe společně prozkoumáme, co v realitě znamená skautská apolitičnost, jak do citlivých témat vstupuje osobní přesvědčení a jak o nich mluvit v oddíle i navenek. S respektem, jasným ukotvením a bez zbytečných hádek.
         image: '/media/hranice,-dialog-1.png'
-      - name: Komunikace
+      - name: Dospělost je scam
         text: |
-          Komunikace je jako hra, kterou nejde hrát v jednom.
-          Chceš zjistit, jak vyložit karty na stůl, kdy si stát za svým a kdy naopak dát prostor druhým? Pojeď s námi zkoumat, co dělat, když ti někdo leze na píseček, jak tvořit bezpečný prostor a mluvit o věcech tak, aby to v týmu fungovalo.
-        image: /media/komunikace_nazev_kopie.jpg
+          Dlouho jsem si myslela, že lidi, co jsou starší, než já, ví něco, co já ještě nevím. A že jednoho dne pochopím svět – práci, vztahy, společnost, politiku – tak, jak ho už chápou oni. Že přestanu mít strach z věcí, co dělám poprvé a začnu si být jistá tím, co dělám. Že mě to někdo, kdo už to umí, prostě naučí. Občas ale přemýšlím, kdy ten den teda přijde a kdy na něj přestali čekat všichni ti dospělejší, starší a zkušenější. Říkám si, že se možná celý život jen ocitáme v situacích, ve kterých jsme ještě nikdy úplně nebyli. Učíme se je zvládat a postupně působit jako někdo, kdo ví, co dělá. Někdy před ostatními a někdy sami před sebou. 
+
+          Kdy je člověk už dospělej? A kde se vůbec vzala tahle představa budoucího, kompetentnějšího já, kterým ještě nejsem, ale jednou bych měla být? A co všechno si kvůli téhle představě zatím nedovoluju? Dojeď na Veronicu a třeba to zjistíš.
+        image: /media/Obrázek.png
 _template: team
 ---
 
