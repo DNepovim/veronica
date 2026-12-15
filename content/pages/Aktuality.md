@@ -8,10 +8,28 @@ teams:
           [https://www.instagram.com/lk\_veronica/](https://www.instagram.com/lk_veronica/)
   - name: na co se můžeš těšit?
     members:
-      - name: Sebevědomí
+      - name: Tady a Teď
         text: |
-          Známe to každý. Chceš začít s novým koníčkem a připojíš se do klubu. Nikoho tam neznáš, jsi nervózní a tu aktivitu jsi nikdy nedělal, bojíš se, že uděláš chyby a ztrapníš se. A nebo potkáš ve škole někoho, kdo vypadá hrozně fajn a že byste si měli, co říct, chceš dotyčného oslovit, ale máš strach, že celá ta situace bude trapná a vlastně ani nevíš, jak začít. A přesně s tímhle ti chceme pomoct! Na letošní Veronice se dozvíš spoustu věcí o tom, jak pracovat se sebevědomím, zkusíme si cítit se komfortně i v naší nekomfortní zóně a že dělat chyby nemusí být jenom špatně. Láká tě to? Tak neváhej a přihlaš se!
-        image: /media/sebevědomí_název_kopie.jpg
+          “Slow down, you crazy child
+
+          You're so ambitious for a juvenile
+
+          But then if you're so smart
+
+          Tell me why are you still so afraid? Mm
+
+          Where's the fire, what's the hurry about?
+
+          You'd better cool it off before you burn it out
+
+          You've got so much to do
+
+          And only so many hours in a day, hey”
+
+          (Vienna, Billy Joel)
+
+          Poslouchal\*a jsi někdy tuhle písničku a řekl\*a si, že na tom asi něco bude…? My ano, a proto jsme se na Veronice rozhodli věnovat tomu, jak zpomalit, vnímat věci kolem sebe, zvládat stres a obecně žít skutečně TADY A TEĎ. Půjdeš do toho s námi?
+        image: /media/TADY-A-TEĎ.png
       - name: Přítomnost
         text: "Sedím ve vlaku a poslouchám holky naproti mně, jak rýmují:\n\n”lentilky neberu, nesnáším nevěru”…\n\nJako moc smyslu v tom nevidím, ale smějí se, já se směju a je to sranda.\n\nZa oknem jsou zbytky sněhu, svítí sluníčko a je krásně.\n\nJsem přítomná TADY a TEĎ. Nemyslím na to, co bude, co bylo.\_\n\nProstě jsem.\n"
         image: /media/přítomnost_nazev_kopie.jpg
