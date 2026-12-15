@@ -6,7 +6,7 @@ teams:
       - name: 'Už se vaří... '
         text: |
           Pro víc info sleduj náš [Instagram](https://www.instagram.com/lk_veronica/)!
-  - name: na co se můžeš těšit?
+  - name: na co se můžeš těšit
     members:
       - name: Tady a Teď
         text: |
@@ -40,7 +40,7 @@ teams:
         image: '/media/hranice,-dialog-1.png'
       - name: Dospělost je scam
         text: |
-          Dlouho jsem si myslela, že lidi, co jsou starší, než já, ví něco, co já ještě nevím. A že jednoho dne pochopím svět – práci, vztahy, společnost, politiku – tak, jak ho už chápou oni. Že přestanu mít strach z věcí, co dělám poprvé a začnu si být jistá tím, co dělám. Že mě to někdo, kdo už to umí, prostě naučí. Občas ale přemýšlím, kdy ten den teda přijde a kdy na něj přestali čekat všichni ti dospělejší, starší a zkušenější. Říkám si, že se možná celý život jen ocitáme v situacích, ve kterých jsme ještě nikdy úplně nebyli. Učíme se je zvládat a postupně působit jako někdo, kdo ví, co dělá. Někdy před ostatními a někdy sami před sebou. 
+          Dlouho jsem si myslela, že lidi, co jsou starší, než já, ví něco, co já ještě nevím. A že jednoho dne pochopím svět – práci, vztahy, společnost, politiku – tak, jak ho už chápou oni. Že přestanu mít strach z věcí, co dělám poprvé a začnu si být jistá tím, co dělám. Že mě to někdo, kdo už to umí, prostě naučí. Občas ale přemýšlím, kdy ten den teda přijde a kdy na něj přestali čekat všichni ti dospělejší, starší a zkušenější. Říkám si, že se možná celý život jen ocitáme v situacích, ve kterých jsme ještě nikdy úplně nebyli. Učíme se je zvládat a postupně působit jako někdo, kdo ví, co dělá. Někdy před ostatními a někdy sami před sebou.
 
           Kdy je člověk už dospělej? A kde se vůbec vzala tahle představa budoucího, kompetentnějšího já, kterým ještě nejsem, ale jednou bych měla být? A co všechno si kvůli téhle představě zatím nedovoluju? Dojeď na Veronicu a třeba to zjistíš.
         image: /media/Obrázek.png
