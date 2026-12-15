@@ -30,9 +30,14 @@ teams:
 
           Poslouchal\*a jsi někdy tuhle písničku a řekl\*a si, že na tom asi něco bude…? My ano, a proto jsme se na Veronice rozhodli věnovat tomu, jak zpomalit, vnímat věci kolem sebe, zvládat stres a obecně žít skutečně TADY A TEĎ. Půjdeš do toho s námi?
         image: /media/TADY-A-TEĎ.png
-      - name: Přítomnost
-        text: "Sedím ve vlaku a poslouchám holky naproti mně, jak rýmují:\n\n”lentilky neberu, nesnáším nevěru”…\n\nJako moc smyslu v tom nevidím, ale smějí se, já se směju a je to sranda.\n\nZa oknem jsou zbytky sněhu, svítí sluníčko a je krásně.\n\nJsem přítomná TADY a TEĎ. Nemyslím na to, co bude, co bylo.\_\n\nProstě jsem.\n"
-        image: /media/přítomnost_nazev_kopie.jpg
+      - name: 'Hodnoty, Hranice a Dialog v praxi'
+        text: |
+          „Vždyť to byl jen vtip!”
+
+          S touto reakcí se setkal skoro každý. Kde ale končí sranda a začínají naše vlastní hranice? Zkusíme rozpoznat argumentační fauly, pojmenovat své hodnoty i potřeby a vést bezpečný dialog i tam, kde se naše pohledy na svět zásadně rozcházejí.
+
+          A co pro mě a mé okolí znamená aktivní občanství? Nad konkrétními příklady z praxe společně prozkoumáme, co v realitě znamená skautská apolitičnost, jak do citlivých témat vstupuje osobní přesvědčení a jak o nich mluvit v oddíle i navenek. S respektem, jasným ukotvením a bez zbytečných hádek.
+        image: '/media/hranice,-dialog-1.png'
       - name: Komunikace
         text: |
           Komunikace je jako hra, kterou nejde hrát v jednom.
