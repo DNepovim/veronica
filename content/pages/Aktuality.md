@@ -3,9 +3,9 @@ title: Aktuality
 teams:
   - name: ročník 2027
     members:
-      - name: Už se vaří... Pro víc info sleduj náš Instagram!
+      - name: 'Už se vaří... '
         text: |
-          [https://www.instagram.com/lk\_veronica/](https://www.instagram.com/lk_veronica/)
+          Pro víc info sleduj náš [Instagram](https://www.instagram.com/lk_veronica/)!
   - name: na co se můžeš těšit?
     members:
       - name: Tady a Teď
