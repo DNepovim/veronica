@@ -106,10 +106,6 @@ teams:
 
           Víš, proč má datel zobák? Ne? A chceš to vědět? Tak pojeď na Veronicu. ;)
         image: /media/IMG_2353.jpg
-      - name: Pája
-        text: |
-          Ahoj, jmenuji se Pája. Jsem z Brna, kde i v 16. oddílu Allium už třetím rokem skautuju. Často mě můžete vidět se hodně smát nebo háčkovat cokoliv užitečného i neužitečného. Ráda hledám nové činnosti, které mě budou bavit a dávat smysl dělat. Začala jsem takhle například šít ledvinky z upcyklovaného materiálu nebo objevuji méně známé české kapely a chození na jejich koncerty je už takový můj denní chleba. Dokončuji tento rok střední pedagogickou školu se specializací dramaťáku a chtěla bych se dále profilovat v environmentu nebo pedagogice.
-        image: /media/paja1.jpg
       - name: Matěj
         text: |
           Já jsem Matěj. Jsem z Brna, konkrétně z Židenic, což formovalo velkou část mojí osobnosti (silný, nebojácný, odolný, hbitý, atd.). Tam taky vedu v 69. oddíle Modrý delfín. Hodně mě baví dobrá hudba a naopak hodně vadí ta špatná. Na Veronice to miluju, protože je to takovej safe space, ve kterým se můžu vyjádřit ačkoliv jinde bych se třeba bál.
