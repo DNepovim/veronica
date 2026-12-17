@@ -59,7 +59,7 @@ teams:
       - name: Babu
         text: ''
         image: /media/babu1.jpg
-      - {}
+      - text: ''
   - name: Servis tým
     members:
       - name: Kenny
@@ -125,10 +125,6 @@ teams:
       - name: Radim
         text: "Jsem Radim a jsem podobnej rozpláclé plastelíně na stěně. Když už tam jednou je, tak nejde vůbec dolů a když už se vám podaří ji sundat, tak po sobě zanechá mastnej flek. Mám rád lidi a rád s nimi i pracuju. Přece jenom se už téměř 26 let součástí společnosti. Rád si dělám legraci, přestože jsem občas sám vážnej, tak vážnost v oblibě moc nemám, naopak mě fascinuje lehkost, se kterou jsou lidé schopni přistupovat ke světu. Dřív jsem se věnoval roverskému kmeni Sürius v Brněnském Kompasu. Vedl jsem nějaké ty kluky a holky, ale dnes už jsem spíš mimo aktivní skautský svět. Skauty nahradilo studium architektury a dalších příbuzných kreativních oborů. Rád přemýšlím nad děním kolem mě, proto může být občas náročné se mnou vést konverzaci, o to víc si vážím pokud někdo nesouhlasí! Rád si zároveň poslechnu novou hudbu, zajdu na zajímavej event, nebo prostě jen na prochajdu.\_\n"
         image: /media/radim1.jpg
-      - name: Babu
-        text: |
-          Vim, co je dobrý a uvařim ti to. Jsem členkou nejsvatější kuchyňské trojice spolu s Májou a Srnou, děláme nejlepší mňamky ze všech koutů světa i od mojí babičky a následující cca dva roky ti bude trochu smutno, že už nic nechutná tak, jako na Veronice. Když zrovna nedělám tuhle bohulibou činnost, tak studuju sociologii a věnuju se systémové problematice vzdělávání a sociálních nerovností (a ráda si o tom popovídám!), pořádám sranda eventíky po Brně (výtvarné workshopy, blešáky a tak), cestuju a jezdím na kole. Mám ráda špás, spink, estetično, béčkový filmy, Veronicu, přírodu, širokou škálu muziky a respektující politické diskuze. Když se za mnou stavíš v kuchyni, nejspíš ti dám nějakou dobrotku a špatnej vtipek.
-        image: /media/babu1.jpg
       - name: Srna
         text: |
           Jsem Srna z Brna a do skautu chodím asi 11 let, z toho jsem 9 let ve vedení, 3 roky jsem vedla brněnský dívčí oddíl Nika a letos budu po páté vařit na Veronice. Vaření na Verči je pro mě vždycky taková gastro dovolená, kde se holkama snažíme vytvářet safe space a kde překonáváme kulinářské výzvy a ostatní z toho mají radost, což je prostě boží! Mimo skaut studuju sociální antropologii a hodně mě baví bavit se o feminismu, výchově a mezilidských vztazích. Ve volným čase teď objevuju kouzlo lození, miluju udělat si pohodičku a dobrej čas a taky cokoliv, co se třpytí.
