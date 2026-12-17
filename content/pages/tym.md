@@ -72,22 +72,6 @@ teams:
 
           Na Veronice budu varit a bude to challange. Uplne bych se kucharem nenazvala ale rada zkousim ruzny crazy receptiky a varici lifehacky a doufam ze je prijedete ochutnat.
         image: /media/IMG_7464.jpg
-      - name: Teri
-        text: |
-          Ahooj, jsem Terka a nejsem ani z Brna, ani z Prahy, ale z úplně malý vesničky, která je pro všechny na druhým konci světa\:D Již několikátým rokem vedu světlušky, ale teď už ne tak intenzivně, protože jsem se za studiem odstěhovala pryč, kde už teda teď spíš nestuduju, než studuju, ale i tak zažívám a získávám úplně supr čupr nový zkušenosti. Miluju pohyb všeho druhu, ale nejlepší jsou pořádný túry po horách zakončený západem sluníčka. Moc ráda ostatním naslouchám a povídám si o hlubších tématech, ale sranda konverzace jsou taky moje\:D Jsem taková klidná systematická dušička, co je na plánování i úplně těch největších maličkostí přímo expert\:D
-
-          Moc ráda vařim dobrý pochoutky a dost často si vymýšlím takový svoje divnorecepty, ale není čeho se bát, na Veronice experimentovat s holkama určitě nebudeme a když joo, tak jen v tom nejlepším světle:)) Takže určitě neváhej a přihlaš se, ať ochutnáš nejenom skvělý jídla, ale i úžasný chvíle a zážitky s ostatními!
-        image: /media/20240701205820_IMG_3658.jpg
-      - name: Mido
-        text: |
-          Jsem Mido, jsem z Brna a podávám ti ruku a pak rukama rozhodím do vzduchu a povídám, že budu na Veronice vařit a pak rychle schovám ty ruce do kapes, protože vím, že je budu při vaření potřebovat a že snad ti tyjo bude chutnat.
-
-          A já mám najednou mluvit o sobě a říkám ti, že mám ráda role play a že se na roli kuchaře moc těším a pak se tě zeptám, jestli ses někdy rozeběhlx z kopce tak rychle, že ti nešlo se zastavit a ty ses chtělx smát a nemohlx přestat a ten moment jako by pořád nabíral rychlost a tobě nohy kmitaly a nešly zastavit, ani jsi nevědělx jestli se bojíš nebo si to užíváš a pak jsi spadlx a trochu to bolelo, ale stejně ses smálx dál, protože se to zdálo jako ta nejjednodušší věc na světě a bylo to vlastně hrozně příjemné a tak jsi leželx na trávě a po chvíli všechno jako by se přeci jen uklidnilo a ty najednou slyšelx vlastní dech, zvuky kolem sebe a mělx čas se zastavit a podívat na to, jak je obloha vlastně modrá. Třeba takový věci já mám ráda.
-
-          Na Veronice se budeme potkávat většinou u jídla, ale prý nejen chlebem živ je člověk a já si troufám doufat, že spolu třeba i prohodíme nějaké slůvko nebo si zahrajeme hru. Hraješ?
-
-          Další věc, co já ráda totiž je, že poznávám nový věci, ochutnávám a těším se na Veronicu, protože tam prý za každou zatáčkou můžeš potkat knedlík s omáčkou!
-        image: /media/b&w_medailonek fotka.jpg
       - name: Pája
         text: ''
         image: /media/paja1.jpg
