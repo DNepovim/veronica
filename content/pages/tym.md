@@ -18,27 +18,10 @@ teams:
 
           Těším se na další lidi, které na Veronice poznám, tak neváhej a přihlaš se!
         image: /media/IMG_7544 2.jpg
-      - name: Čenda
-        text: |
-          ahoj, sem Čenda a sem z Brna. Už dlouho tu vedu chlapecký oddíl Orion, a k tomu mě ještě před pár lety uchvátila Verča, a stále mě to moc baví :). V životě se furt tak nějak hodně hledám, a velmi často zkouším nové věci, u kterých pak zůstanu, a nebo si najdu nějaké další. A že se jich teď docela nakupilo! Moc rád fotím, jezdím na kole, jednokolce či skejtu, běhám, boulderuju, kreslím a tetuju, miluju cestování a poznávání nových lidí - a moc se těším, až na Verči poznám spoustu super dalších!
-        image: /media/6a592b6e-f8b8-4557-92a7-08b0af9da72a.jpg
-      - name: Tuli
-        text: |
-          Ahoj čau, jsem Tuli, ale vůbec se tak nejmenuju. Skautuju už hrozně dlouho v Brně-Líšni a Verča je moje oblíbená skautská věc.
-
-          Mám ráda barevno a kreativno, zábavný lidi a když je venku hezky. I když si hodně hlídám svůj časoprostor, ordinuju si věci mimo svoji komfortní zónu, který pak dlouho zpracovávám.
-
-          Jsem organizační freak.
-
-          Rajčata jsou z kulinářského pohledu moje oblíbená zelenina, ale z botanického pohledu nejsou moje oblíbené ovoce.
-        image: /media/50928932-ae91-489e-aea8-4155c347eede.jpeg
       - name: Jojo
         text: |
           Jsem Jojo. Ráda dělám v životě věci, co mi dávají smysl a který můžu dělat s lidma, se kterejma je mi dobře. Proto jsem 5 let vedla náš náš smíšený oddíl Allium v Brně a přelétala mezi ČLK Rozrazilem a LK Veronicou. Verča mi přirostla k srdci natolik, že jsem se u ní už rozhodla zůstat. Studovala jsem divadelní produkci a management na JAMU a potom andragogiku na MUNI. Tahle směsice mě potom pracovně přivedla k dětskému ombudsmanovi, kde koordinuju participaci a vzdělávání! Daří se mi tak mít smysluplno i v pracovním životě, jupiii! Hodně mě na srdíčku těší lezení, jóga, focení, saunovačky a otužovačky. Tíží mě těžkosti světa, oligarchičtí pánové, klimatický hrůzostrašnosti i nedodržování lidských práv všude různě po světě. Hodně ráda bych svým žitím aktivně působila na to, aby nám tu všem společně bylo aspoň o trochu líp. A moc se na to na Verči těším!
         image: /media/veronica 2027 znovu.jpg
-      - name: Křečína
-        text: "Čauky, já jsem Křečína a jsem z Jihlavy. Spoluvedu vlčácký oddíl Kňouři ve středisku Divočáci. Studuji sociální činnost, ale asi jsem se v tom nenašla. Proto bych ráda pokračovala cestou učitelství a nejlépe výtvarky. Mám moc ráda umění a věci s tím spojené. Mezi další věci co mám ráda patří cestování, tvoření, strávený čas s kamarády a poznávání nových věcí. Jsem pro každou kravinu a do všeho jdu pohlavě. Určitě neodmítnu společné zpívání u ohně. Jo a hrozně nemám ráda rajčata.\n\nNa všechny z vás se hrozně těším!! Vidíme se na Verče :)\n\nPS:\_ Hele takový fun fact. Když nás někdo lechtá, tak si náš mozek myslí, že nám ta osoba chce ublížit a proto se začneme smát, aby tím jakoby obalamutil toho člověka. Jakože nás to nebolí, ale že se nám to líbí. No a tím pádem se nemůzeme polechtat sami. Zajímá mě i tvuj fun fact :)\n"
-        image: /media/7feddeb8-fe6c-43f9-9882-740ae037cedb.jpg
       - name: Kuky
         text: |
           Ahoj, jsem Kuky a tuhle rybu jsme chytili v řece Lemmenjoki v národním parku v Laponsku do ikea sáčku za pomoci rozžvýkaných bebeček. Kamarád si udělal srandu, že pokud ji chytí do pusy ze vzduchu, tak ji sní. Jako každý správný vegetarián jsem teda tuhle rybičku vzala a hodila ji do vzduchu… akorát asi moc dobře mířím a reálně jsem se náhodou trefila tomu kamarádovi do pusy- do zubů… no a tak nějak vznikla tahle fotka… A pokud vás zajímá i něco jiného, tak pojeďte na Veronicu a ráda si pokecám o čemkoli!
@@ -49,13 +32,34 @@ teams:
         text: |
           Ahoj! Jsem Biváďa, skautuju v Hradci (Jindřichově!!!) a bydlím v Hůrkách. Ráda trávím čas v přírodě, sportuju, čtu, vymýšlím zajímavé akcičky nebo se mazlím s nějakou kočkou. Občas zkouším být kreativní nebo dělat hudbu a miluju dobrý jídlo. S kamarády se vrhnu v podstatě do čehokoli (kromě karaoke…. nebo…?). Ráda se učím novým věcem a poznávám nové lidi a na to je Veronica úplně ideální, mrk:) Těším se na vás!
         image: /media/2.jpg
+      - name: Křečína
+        text: "Čauky, já jsem Křečína a jsem z Jihlavy. Spoluvedu vlčácký oddíl Kňouři ve středisku Divočáci. Studuji sociální činnost, ale asi jsem se v tom nenašla. Proto bych ráda pokračovala cestou učitelství a nejlépe výtvarky. Mám moc ráda umění a věci s tím spojené. Mezi další věci co mám ráda patří cestování, tvoření, strávený čas s kamarády a poznávání nových věcí. Jsem pro každou kravinu a do všeho jdu pohlavě. Určitě neodmítnu společné zpívání u ohně. Jo a hrozně nemám ráda rajčata.\n\nNa všechny z vás se hrozně těším!! Vidíme se na Verče :)\n\nPS:\_ Hele takový fun fact. Když nás někdo lechtá, tak si náš mozek myslí, že nám ta osoba chce ublížit a proto se začneme smát, aby tím jakoby obalamutil toho člověka. Jakože nás to nebolí, ale že se nám to líbí. No a tím pádem se nemůzeme polechtat sami. Zajímá mě i tvuj fun fact :)\n"
+        image: /media/7feddeb8-fe6c-43f9-9882-740ae037cedb.jpg
       - name: Ercas
         text: |
           Čau ahoj, jmenuji se Ercas a jsem z Brna, kde se chystám nastoupit na výšku. Potrpím si na dobrý jídlo (hlavně ve velkých porcích). Rád si zahraju ragbýčko nebo skočím do gymu. Všechny svoje úspory utrácím za LEGO.
         image: /media/3.jpg
+      - name: Tuli
+        text: |
+          Ahoj čau, jsem Tuli, ale vůbec se tak nejmenuju. Skautuju už hrozně dlouho v Brně-Líšni a Verča je moje oblíbená skautská věc.
+
+          Mám ráda barevno a kreativno, zábavný lidi a když je venku hezky. I když si hodně hlídám svůj časoprostor, ordinuju si věci mimo svoji komfortní zónu, který pak dlouho zpracovávám.
+
+          Jsem organizační freak.
+
+          Rajčata jsou z kulinářského pohledu moje oblíbená zelenina, ale z botanického pohledu nejsou moje oblíbené ovoce.
+        image: /media/50928932-ae91-489e-aea8-4155c347eede.jpeg
+      - name: Čenda
+        text: |
+          ahoj, sem Čenda a sem z Brna. Už dlouho tu vedu chlapecký oddíl Orion, a k tomu mě ještě před pár lety uchvátila Verča, a stále mě to moc baví :). V životě se furt tak nějak hodně hledám, a velmi často zkouším nové věci, u kterých pak zůstanu, a nebo si najdu nějaké další. A že se jich teď docela nakupilo! Moc rád fotím, jezdím na kole, jednokolce či skejtu, běhám, boulderuju, kreslím a tetuju, miluju cestování a poznávání nových lidí - a moc se těším, až na Verči poznám spoustu super dalších!
+        image: /media/6a592b6e-f8b8-4557-92a7-08b0af9da72a.jpg
       - name: Arvos
         text: "Zdarec, jsem Arvos a jsem z Brna. Tam spoluvedu 18. oddíl medvědi ve středisku A JE TO! Mega rád chodím od posilky, cestuju, koukám na filmiky či seriály, chodím do různých podniků poznávat gastronomii, stavím lego, občas něco zahraju a mega rád se učím novým věcem!\_\n\nTaky rád rozjíždím nový věci a několik jich na sobě, což občas je trochu pain, ale mega mě baví být pod tím stresem \\:Dd.\n\nNa Verče jsem teď nově a mega se těším až o něčem pokecáme ! (:\n"
         image: /media/1 (2).jpg
+      - name: Babu
+        text: ''
+        image: /media/babu1.jpg
+      - {}
   - name: Servis tým
     members:
       - name: Kenny
