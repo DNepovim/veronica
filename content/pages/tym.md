@@ -88,6 +88,9 @@ teams:
 
           Další věc, co já ráda totiž je, že poznávám nový věci, ochutnávám a těším se na Veronicu, protože tam prý za každou zatáčkou můžeš potkat knedlík s omáčkou!
         image: /media/b&w_medailonek fotka.jpg
+      - name: Pája
+        text: ''
+        image: /media/paja1.jpg
   - name: Starci
     members:
       - name: Jůla
