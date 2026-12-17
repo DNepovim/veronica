@@ -59,7 +59,6 @@ teams:
       - name: Babu
         text: ''
         image: /media/babu1.jpg
-      - text: ''
   - name: Servis tým
     members:
       - name: Grace
