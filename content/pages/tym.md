@@ -62,10 +62,6 @@ teams:
       - text: ''
   - name: Servis tým
     members:
-      - name: Kenny
-        text: |
-          na mojí první výpravě mi dali přezdívku kenny, který jsem se nikdy nezbavila, ale vlastně jí mám fakt ráda, ale komoleniny jmen radši. na veronice s holkama vaříme prvním rokem tak s náma měj trochu trpělivosti. skautuju v pražskym středisku Javor, konkrétně v koedukovaným oddílu Lvíčat a zároveň dodělávám poslední rok na střední a makám v baru. jsem trochu nešikovná a nejde mi být seriózní, ráda si povídám ale je možný že přestanu dávat pozor. mám ráda kočky a když nevidím svoje kamarády den, už se mi po nich stýská. taky ráda cestuju a mám nemístný humor. nemám ráda zimu protože je mi permanentně zima a pořád je tma.
-        image: /media/IMG_4013.jpg
       - name: Grace
         text: |
           Caukyy, jsem Grace a mam rada spoustu veci. Ze zacatku treba serialy, chemii, balet nebo block blast. Veci co nemam rada moc neni ale jedna z nich je treba syntax(doufam ze to nejde moc poznat). Posledni dobou uz moc nevedu a mozna je to trosku brzo na to ze jsem jeste nedokoncila stredni ale jsem just a girl co je jen trosku bussy. Jinak jsem z Brna z Vrbovce a naky Brnesky na cute kavarny nebo sekace tipiky rada ziskam i predam :)
